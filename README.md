@@ -31,7 +31,7 @@ This GitHub repo will help you run MT5 on a Linux VPS using Docker, KasmVNC, and
    ```bash
    mkdir projectMT5
    cd projectMT5
-   sudo git clone <url of this repo>
+   sudo git clone -b main --single-branch https://github.com/dharaarpan7/Ubuntu-Docker-KasmVNC-Wine-MT5-intregation-for-Algos-in-x86-64-cpu.git
    ```
 
 2. **🚀 Run Installation Script**
