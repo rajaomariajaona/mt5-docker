@@ -50,7 +50,7 @@ This GitHub repo will help you run MT5 on a Linux VPS using Docker, KasmVNC, and
    Example: `$2y$05$MuKA6rYCP0X3mxy9RzBibeuvzop.Pw150KJxvPDCuzXpracKUorGu`
 
    ```bash
-   cd "projectMT5/Ubuntu-Docker-KasmVNC-Wine-MT5 integration for Algos in x86-64 cpu/main"
+   cd "projectMT5/Ubuntu-Docker-KasmVNC-Wine-MT5 integration for Algos in x86-64 cpu/setup"
    sudo htpasswd -nB admin
    ```
 
