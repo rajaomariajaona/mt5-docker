@@ -1,8 +1,6 @@
 #!/bin/bash
 
-sudo apt update
-
-sudo apt full-upgrade -y
+sudo apt update && sudo apt full-upgrade -y
 
 sudo apt install docker.io -y
 
@@ -23,5 +21,6 @@ sudo systemctl enable firewalld
 
 sudo apt install netfilter-persistent -y
 sudo netfilter-persistent save
+
 
 sudo reboot
