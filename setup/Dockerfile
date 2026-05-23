@@ -24,7 +24,9 @@ RUN apt-get install -y \
     wget \
     python3-pyxdg \
     netcat \
-    && pip3 install --upgrade pip
+    python-is-python3 \
+    && pip3 install --upgrade pip \
+    && pip3 install mt5-remote
 
 # Add WineHQ repository key and APT source
 RUN wget -q https://dl.winehq.org/wine-builds/winehq.key > /dev/null 2>&1\
@@ -56,3 +58,5 @@ RUN touch /var/log/mt5_setup.log && \
     chmod 644 /var/log/mt5_setup.log
 
 VOLUME /config
+
+EXPOSE 18812
